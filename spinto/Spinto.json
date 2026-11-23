@@ -3073,9 +3073,9 @@
       "description": "for secret mirror popup title"
     },
     "bg": {
-      "value": "#030E2A",
+      "value": "#2C144A",
       "type": "color",
-      "description": "use for bg search widget for providers popup"
+      "description": "use for bg search bar widget "
     },
     "dropdown-content": {
       "value": "{text.light}",
