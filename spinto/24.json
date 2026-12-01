@@ -3456,7 +3456,7 @@
         }
       },
       "popup-2": {
-        "value": "#160829",
+        "value": "linear-gradient(180deg, #092546 0%, #071E39 100%)",
         "type": "color"
       },
       "popup-1": {
